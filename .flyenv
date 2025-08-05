@@ -1,0 +1,2 @@
+#!/bin/zsh
+export PATH="/Users/mac/Library/PhpWebStudy/app/static-php-8.0.30:/Users/mac/Library/PhpWebStudy/app/static-php-8.0.30/bin:/Users/mac/Library/PhpWebStudy/app/static-php-8.0.30/sbin:$PATH" #FlyEnv-ID-I7d3jffDzyMCaL7mdx9aSZ86EaffH5sN
